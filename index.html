@@ -330,7 +330,11 @@
 
         /* ===== HERO ===== */
         .hero {
-            background: var(--bg-hero);
+            background-color: var(--bg-hero);
+            background-image: url('assets/imagens/fundo.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
             padding: 54px 0 68px;
         }
 
@@ -351,11 +355,10 @@
             max-width: 100%;
             aspect-ratio: 3 / 4;
             height: auto;
-            border-radius: 12px;
+            border-radius: 0;
             object-fit: cover;
             object-position: center top;
             box-shadow: 0 8px 28px var(--shadow-hover);
-            border: 6px solid #ffffff;
             display: block;
             margin: 0 auto;
         }
@@ -551,9 +554,8 @@
             height: 100%;
             object-fit: cover;
             object-position: center top;
-            border-radius: 20px;
+            border-radius: 0;
             box-shadow: 0 8px 28px var(--shadow-hover);
-            border: 6px solid #ffffff;
             display: block;
         }
 
@@ -721,9 +723,8 @@
             height: 100%;
             object-fit: cover;
             object-position: center center;
-            border-radius: 20px;
+            border-radius: 0;
             box-shadow: 0 8px 28px var(--shadow-hover);
-            border: 6px solid #ffffff;
             display: block;
         }
 
@@ -875,10 +876,9 @@
         .contato-imagem img {
             width: 310px;
             height: 310px;
-            border-radius: 50%;
+            border-radius: 0;
             object-fit: cover;
             box-shadow: 0 8px 28px var(--shadow-hover);
-            border: 6px solid var(--bg-secondary);
         }
 
         .contato-info {

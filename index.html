@@ -874,11 +874,16 @@
         }
 
         .contato-imagem img {
-            width: 310px;
-            height: 310px;
+            width: 300px;
+            max-width: 100%;
+            aspect-ratio: 3 / 4;
+            height: auto;
             border-radius: 0;
             object-fit: cover;
+            object-position: center top;
             box-shadow: 0 8px 28px var(--shadow-hover);
+            display: block;
+            margin: 0 auto;
         }
 
         .contato-info {
@@ -1622,8 +1627,8 @@
             <div class="contato-imagem fade-left">
                 <img src="assets/imagens/karol_3.jpg"
                      alt="Karolayne, psicóloga clínica"
-                     width="310"
-                     height="310"
+                     width="300"
+                     height="400"
                      loading="lazy" />
             </div>
         </div>
